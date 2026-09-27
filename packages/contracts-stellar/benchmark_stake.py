@@ -17,6 +17,8 @@ import argparse
 from datetime import datetime
 from typing import Dict, List, Any
 
+import utils.transport
+import utils.session
 # Configuration
 CONTRACT_DIR = os.path.join(os.path.dirname(__file__), "..")
 ITERATIONS_DEFAULT = 10
